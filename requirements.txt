@@ -1,0 +1,25 @@
+# Phase 1: Browser Automation, Vision Models & COCO Validation
+playwright==1.65.2
+requests==2.34.2
+Pillow==13.0.0
+pycocotools==2.0.11
+jsonschema==4.26.0
+transformers==5.24.1
+openai==3.44.0
+google-genai==3.6.1
+groq==1.7.0
+pydantic==2.14.4
+python-dotenv==1.2.4
+tqdm==4.70.1
+
+# Phase 1.04 & Phase 2: OpenCV Preprocessing, Custom PyTorch CNN & Tracking
+torch==2.15.0
+torchvision==0.29.2
+opencv-python==5.1.0.95
+numpy==2.5.5
+tensorboard==2.22.0
+wandb==0.31.2
+
+# Phase 3: Agentic RAG Data Auditor (Qdrant + BGE Embeddings)
+qdrant-client==1.20.0
+sentence-transformers==6.3.0

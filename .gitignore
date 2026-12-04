@@ -1,0 +1,38 @@
+# Environment & secrets
+.env
+.env.local
+
+# Conda / Python virtual environments
+Yenv/
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+Augle_AI_AI_Intern_Assignment_(Sept,_26)_895453.pdf
+# Raw scraped datasets & generated artifacts
+data/raw_images/
+artifacts/*
+!artifacts/training_metrics.json
+checkpoints/
+runs/
+wandb/
+qdrant_db/
+
+# Model weights & binaries (prevent GitHub >100MB push errors)
+models/
+*.pt
+*.pth
+*.ckpt
+*.onnx
+*.safetensors
+*.bin
+*.h5
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
