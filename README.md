@@ -19,7 +19,6 @@ An end-to-end, reproducible AI/ML engineering pipeline for **Printed Circuit Boa
 ├── requirements.txt           # Strictly pinned (==) dependency versions
 ├── .env.example               # Environment template for API keys & Qdrant/BGE settings
 ├── .gitignore                 # Excludes secrets, raw images, checkpoints, TensorBoard & Qdrant binaries
-├── docs/                      # Phase-by-phase engineering & interview explainers
 └── data/
     └── annotations_coco.json  # Validated COCO dataset (165 images, 548 annotations)
 ```
@@ -185,9 +184,4 @@ Python Tool Calls Executed:
 
 ---
 
-## Private GitHub Submission Checklist
-
-1. Create a **private** repository on GitHub.
-2. Push files (`git init`, `git add .`, `git commit -m "End-to-end PCB vision pipeline and RAG data auditor"`, `git push -u origin main`). `.gitignore` ensures `.env`, `venv/`, `data/raw_images/`, `checkpoints/`, `runs/`, and `qdrant_db/` are excluded.
-3. Add the evaluator's GitHub username under **Settings → Collaborators**.
 
